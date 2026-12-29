@@ -1,0 +1,18 @@
+# Единая цена для всех спавнеров
+spawner_price: 100000
+pickaxe_price: 100000
+
+# Награда за убийство моба, заспавненного спавнером
+mob_kill_reward: 1000
+
+# Список мобов, спавнеры которых продаются в магазине
+mobs:
+  - ZOMBIE
+  - SKELETON
+  - CREEPER
+  - SPIDER
+  - BLAZE
+  - ENDERMAN
+  - PIG
+  - COW
+  - CHICKEN
